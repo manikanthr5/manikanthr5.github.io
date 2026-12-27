@@ -14,7 +14,7 @@ Progress as of Sep 19, 2026: 7/41.
 
 1. ✗ Visit Manali
 1. ✗ Visit Mountain View Google Office
-1. ✗ <a href="/about/visit-100-countries" target="_blank" title="visit 100 countries">Visit 100 countries</a> [1/100]
+1. ✗ <a href="/about/visit-100-countries" target="_blank" title="visit 100 countries">Visit 100 countries</a> [5/100]
 1. ✗ Fly an aeroplane
 1. ✓ See Kashmir
 1. ✓ Build a house for my parents
@@ -55,8 +55,9 @@ Progress as of Sep 19, 2026: 7/41.
 1. ✗ Design and publish a game
 1. ✗ Visit Antartika
 1. ✗ Trek to Himalaya Base Camp
+1. ✗ USA Round Trip
+1. ✗ Learn Surfing
 1. ✗ 
-1. ✗
 1. ✗
 
 But always:
@@ -80,8 +81,8 @@ Some life lessons learnt by experience or read online:
 5. You don't need to have an opinion on everything. It's perfectly reasonable to have no opinion on something that you haven't researched or don't understand.
 6. You probably won't be remembered or have a legacy. In a few thousand years, chances are we will all be forgotten.
 7. You can tell everything you need to know about a person by observing:
-   - how they treat service workers and
-   - whether they put their shopping cart back.
+ - how they treat service workers and
+ - whether they put their shopping cart back.
 8. You can get pretty damn far in life by just saying what you're going to do and then doing it. No fancy hack needed.
 9. Most of us need fewer friends and more intellectual sparring partners. Friends are easy to come by, but intellectual sparring partners question our assumptions and force us to level up.
 10. Being kind to people is the only real life hack. Kindness remains severely underrated.
